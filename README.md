@@ -400,6 +400,7 @@ vortex-gateway-4.1-hardened/
 ### 💳 کارت بانکی
 
 `6219861953261657`
+دانیال سلطانی
 
 ### 🟡 BNB Smart Chain (BEP-20)
 

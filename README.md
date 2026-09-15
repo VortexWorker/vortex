@@ -390,4 +390,23 @@ vortex-gateway-4.1-hardened/
 
 ## English documentation
 
-نسخه کامل انگلیسی در [README_EN.md](README_EN.md) قرار دارد.
+نسخه کامل انگلیسی در [README_EN.md]
+(README_EN.md) قرار دارد.
+
+## ❤️ حمایت مالی از پروژه
+
+اگر این پروژه برای شما مفید بوده، می‌توانید با حمایت مالی به ادامه توسعه آن کمک کنید.
+
+### 💳 کارت بانکی
+
+`6219861953261657`
+
+### 🟡 BNB Smart Chain (BEP-20)
+
+`0x3fa60d6988872a97427662457C33a143d5b8a4E4`
+
+### ₿ Bitcoin
+
+`bc1qpudyqa7xz0xt7s2aphswnhpzqt0jt8ernehl4r`
+
+از حمایت شما ممنونم ❤️
